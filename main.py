@@ -10,11 +10,13 @@ late pretending nothing happened.
 
 The comedy works through misplaced confidence. A broken umbrella is a
 small, ordinary failure, but the narrator treats the storm like a rival
-with inside information. That exaggeration turns embarrassment into a
-tiny courtroom defense, complete with an alibi, a motive, and a verdict
-the listener is invited to accept. Nothing here fixes the umbrella; the
-point is to make the excuse so brazen that it becomes the memorable
-part of the arrival.
+with inside information and a grudge against punctuality. That
+exaggeration turns embarrassment into a tiny courtroom defense,
+complete with an alibi, a motive, and a verdict the listener is
+invited to accept before the dripping even stops. Nothing here fixes
+the umbrella or dries a single sleeve; the point is to make the excuse
+so brazen that it becomes the memorable part of the arrival, the story
+retold long after the puddle has evaporated.
 
 Implementation is deliberately plain standard-library Python, with no
 third-party imports for a grader environment to trip over. The final
